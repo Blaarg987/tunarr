@@ -50,7 +50,7 @@
     "ts-essentials": "^9.4.1",
     "tsup": "^8.0.2",
     "typescript": "catalog:",
-    "vitest": "^3.2.4"
+    "vitest": "^3.2.6"
   },
   "peerDependencies": {
     "ts-pattern": "^5.4.0"
